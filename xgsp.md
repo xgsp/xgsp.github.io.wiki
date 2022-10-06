@@ -4,7 +4,7 @@
 *******
 **永久地址：xgsp.tv（如国内无法访问请翻墙）**
 *******
-**永久发布页地址：[xgsp.github.io](https://github.com/xgsp/xgsp.github.io)**
+**永久发布页地址：[xgsp.github.io](https://xgsp.github.io)**
 *******
 **❤️ 👉 【视频最新地址01】 ：[xgsp.fun](https://xgsp.fun/)**
 *******
