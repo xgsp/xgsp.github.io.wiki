@@ -6,7 +6,7 @@
 *******
 **永久发布页地址：[xgsp.github.io](https://github.com/xgsp/xgsp.github.io)**
 *******
-**❤️ 👉 【最新01】 ：[xgsp.fun](https://xgsp.fun/)**
+**❤️ 👉 【视频最新地址01】 ：[xgsp.fun](https://xgsp.fun/)**
 *******
 **✨重要提醒✨收藏本页面(xgsp.in)，避免迷路！**
 ***
